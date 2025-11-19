@@ -1,0 +1,220 @@
+
+#na{
+  /* background-attachment: fixed; */
+color: rgb(128, 255, 212);
+font-size:xx-large;
+font-family:monospace;
+    background: linear-gradient(to right, rgb(128, 255, 212)80%, rgb(154, 52, 201));
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+
+}
+#aa{
+  /* background-attachment: fixed; */
+color: rgb(128, 255, 212);
+font-size:xx-large;
+font-family:monospace;
+    background: linear-gradient(to right, rgb(128, 255, 212), rgb(154, 52, 201)100%);
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+
+}
+#aaa{
+  /* background-attachment: fixed; */
+color: rgb(154, 52, 201);
+font-size:xx-large;
+font-family:monospace;
+    /* background: linear-gradient(to right, rgb(128, 255, 212)1%, rgb(154, 52, 201)99%);
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+   */
+
+}
+/* 
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+} */
+.navbar-dark .navbar-toggler-icon {
+  filter: brightness(200%);
+}
+
+
+
+/* image */
+.image-container {
+  /* margin:150px; */
+ 
+  position: relative;
+    /* adjust size */
+  height: 300px;
+  overflow: hidden;
+  border-radius: 40px;
+
+}
+
+/* Bottom image (normal face) */
+.bottom-img {
+  
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Top image (with mask) */
+.top-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.6s ease;
+}
+
+/* Hover effect → mask fades out */
+.image-container:hover .top-img {
+  opacity: 0;
+}
+
+/* image */
+
+
+.timeline {
+  position: relative;
+  margin-left: 30px;
+  padding-left: 20px;
+  border-left: 3px solid white; /* vertical line */
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -11px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  border: 3px solid #0d6efd; /* Bootstrap primary */
+}
+
+.timeline-content {
+  margin-left: 30px;
+  color: white; /* text color (adjust if needed) */
+}
+
+.timeline-content h5 {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+
+.about-text {
+  opacity: 0;
+  animation: fadeIn 4s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+
+/* BORDER ANIMATION */
+.snake-box {
+  position: relative;
+  width: 400px;
+  height: 220px;
+  margin: 40px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000000;
+}
+
+.snake-border {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.snake-rect {
+  fill: none;
+  stroke-width: 10;
+  stroke-dasharray: 2 10;  /* fewer dashes */
+  stroke-dashoffset: 1000;
+  animation: snake 5s linear infinite; /* continuous circulation */
+}
+
+@keyframes snake {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff;
+  padding: 20px;
+}
+
+
+
+/* ICONS HTMl */
+#icon{
+  color: #ffffff;      /* HTML5 orange */
+  font-size: 90px;     /* size of the icon */
+}
+#icond{
+  color: #ffffff;      /* HTML5 orange */
+  font-size: 70px;     /* size of the icon */
+}
+
+#html{
+  /* background-attachment: fixed; */
+  opacity: .7;
+background-color: rgb(128, 255, 212);
+font-size:xx-large;
+font-family:monospace;
+    background: linear-gradient(to right, rgb(128, 255, 212), rgb(154, 52, 201)100%);
+   /* -webkit-background-clip: text; */
+  /* -webkit-text-fill-color: transparent; */
+  border-radius: 10px;
+}
+
+#icon:hover {
+  color: #000000;          /* brighter orange on hover */
+  transform: scale(1.2);   /* grows slightly */
+  transition: all 0.3s ease;
+}
+#icond:hover {
+  color: #000000;          /* brighter orange on hover */
+  transform: scale(1.2);   /* grows slightly */
+  transition: all 0.3s ease;
+}
+
+
+#iconc{
+  color: #ffffff;      /* HTML5 orange */
+  font-size: 50px;     /* size of the icon */
+}
+#iconc:hover{
+     
+    background: linear-gradient(to right, rgb(128, 255, 212)80%, rgb(154, 52, 201));
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;        /* brighter orange on hover */
+  transform: scale(1.2);   /* grows slightly */
+  transition: all 0.3s ease;
+
+}
